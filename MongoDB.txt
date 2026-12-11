@@ -1,0 +1,26 @@
+
+NoSQL:-
+Mongodb couch db redis  
+
+MongoDB ? 
+mongodb is No SQL Database.
+Schemaless Database. Structure 
+
+MongoDB Server - DB 
+MongoDB Compass - GUI Tool
+MongoDB Shell - CLI
+
+
+MongoDB: 8.0.X
+
+
+show dbs
+use db
+db
+db.createCollection("emp")
+show collections
+db.emp.find()
+db.emp.insertOne()
+db.emp.insertMany()
+db.emp.insertOne({"name":"Bapuji","gender":"Male"})
+
